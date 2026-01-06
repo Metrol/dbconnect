@@ -22,7 +22,7 @@ class MySQL implements Schema
     use Network;
     use Options;
 
-    const DB_TYPE = 'mysql';
+    const string DB_TYPE = 'mysql';
 
     /**
      * Database name to connect to

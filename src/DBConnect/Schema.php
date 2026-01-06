@@ -14,12 +14,12 @@ namespace Metrol\DBConnect;
  */
 interface Schema
 {
-    const EX_MISSING_CREDENTIALS = 'Missing connection credentials';
-    const EX_DATABASE_NAME       = 'Must have a database name in order to connect';
+    const string EX_MISSING_CREDENTIALS = 'Missing connection credentials';
+    const string EX_DATABASE_NAME       = 'Must have a database name in order to connect';
 
-    const DEF_HOST = 'localhost';
+    const string DEF_HOST = 'localhost';
 
-    const DSN_DELIM = ';';
+    const string DSN_DELIM = ';';
 
     /**
      * Set the database name to talk to

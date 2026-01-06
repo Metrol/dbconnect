@@ -16,7 +16,7 @@ use PDO;
  */
 class Bank
 {
-    const DEFAULT_NAME = 'default';
+    const string DEFAULT_NAME = 'default';
 
     /**
      * The list of Connect objects

@@ -67,7 +67,7 @@ class INI
             $this->setConnectionValues($schema, $attributes);
             $this->setOptions($schema, $attributes);
 
-            (new Connect($schema))->bankIt($connectionName);
+            new Connect($schema)->bankIt($connectionName);
         }
 
         return $this;
@@ -164,7 +164,7 @@ class INI
     }
 
     /**
-     * Fill in the array of connection keys that should not be interpereted as
+     * Fill in the array of connection keys that should not be interpreted as
      * a connection option.
      *
      */

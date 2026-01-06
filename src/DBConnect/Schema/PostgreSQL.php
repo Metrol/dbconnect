@@ -21,27 +21,27 @@ class PostgreSQL implements Schema
     use Network;
     use Options;
 
-    const DB_TYPE = 'pgsql';
+    const string DB_TYPE = 'pgsql';
 
-    const DEFAULT_PORT = 5432;
+    const int DEFAULT_PORT = 5432;
 
     /**
      * PostgreSQL specific connection attributes
      *
      */
-    const CONNECT_TIMEOUT  = 'connect_timeout';
-    const SSL_MODE         = 'sslmode';
-    const KERBEROS_SERVICE = 'krbsrvname';
-    const SERVICE_NAME     = 'service';
+    const string CONNECT_TIMEOUT = 'connect_timeout';
+    const string SSL_MODE        = 'sslmode';
+    const string KERBEROS_SERVICE = 'krbsrvname';
+    const string SERVICE_NAME     = 'service';
 
     /**
      * SSL Modes
      *
      */
-    const SSLMODE_DISABLE = 'disable';
-    const SSLMODE_ALLOW   = 'allow';
-    const SSLMODE_PREFER  = 'prefer';
-    const SSLMODE_REQUIRE = 'require';
+    const string SSLMODE_DISABLE = 'disable';
+    const string SSLMODE_ALLOW   = 'allow';
+    const string SSLMODE_PREFER = 'prefer';
+    const string SSLMODE_REQUIRE = 'require';
 
     /**
      * Database name to connect to
